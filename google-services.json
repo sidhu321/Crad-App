@@ -1,0 +1,38 @@
+{
+  "project_info": {
+    "project_number": "28061958667",
+    "project_id": "card-game-a79d3",
+    "storage_bucket": "card-game-a79d3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:28061958667:android:704d20fb7448726bbf3d0e",
+        "android_client_info": {
+          "package_name": "com.shitheadgame"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "777074617192-n44s5n5u57409m4l19kuek077rnt7g81.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.shitheadgame",
+            "certificate_hash": "34e9e97489ed3125f5d3fe778948a9383e2d5b71"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "[GCP_API_KEY]"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
